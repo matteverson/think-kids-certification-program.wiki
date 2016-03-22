@@ -1,6 +1,6 @@
 Welcome to the think-kids-certification-program wiki!
 
-This project is based on a standard AngularJS project from the [angular-fullstack-generator](https://github.com/angular-fullstack/generator-angular-fullstack).
+This project is based on a standard [AngularJS](https://code.angularjs.org/1.5.2/docs/guide) project from the [angular-fullstack-generator](https://github.com/angular-fullstack/generator-angular-fullstack).
 
 The goal is to provide an administrator with flexible tools to create "assignments" and manage their completion by users. Assignments can contain as many fields as desired and include file attachments. Some users may be instructors or mentors with oversight of others, but any group can have multiple courses of assignments they need to complete.
 
