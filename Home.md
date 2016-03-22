@@ -2,7 +2,9 @@ Welcome to the think-kids-certification-program wiki!
 
 This project is based on a standard AngularJS project from the [angular-fullstack-generator](https://github.com/angular-fullstack/generator-angular-fullstack).
 
-There are two major sections, the AngularJS client and a NodeJS server utilizing MongoDB as a data store.
+The goal is to provide an administrator with flexible tools to create "assignments" and manage their completion by users. Assignments can include as many fields as desired and include file attachments. Some users may be instructors or mentors with oversight of others, but any group can have multiple courses of assignments they need to complete.
+
+There are two major sections to the project, the AngularJS client and a NodeJS server utilizing MongoDB as a data store.
 
 ## Client
 
