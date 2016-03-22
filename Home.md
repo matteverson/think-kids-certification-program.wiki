@@ -8,7 +8,7 @@ There are two major sections to the project, the AngularJS client and a NodeJS s
 
 ## Client
 
-The front end allows [Formly](https://github.com/formly-js/angular-formly)-compliant forms to be designed using an online form designer. Users complete these forms as assignments. Assignments may be reviewed by instructors, and they are saved for later review. A complete user-to-user and user-to-group messaging system is included as well, with integrated email notifications of pending messages.
+The front end allows [Formly](https://github.com/formly-js/angular-formly)-compliant forms to be designed using an [online form designer](https://github.com/MacKentoch/easyFormGenerator). Users complete these forms as assignments. Assignments may be reviewed by instructors, and they are saved for later review. A complete user-to-user and user-to-group messaging system is included as well, with integrated email notifications of pending messages.
 
 ## Server
 
