@@ -16,4 +16,4 @@ The server is a simple REST API alongside the static HTML+JS of the client. It c
 
 ## Building
 
-Run `npm install` then `grunt build`. To start the local development webserver run `grunt serve`.
+Run `npm install && bower install` then `grunt build`. To start the local development webserver run `grunt serve`.
