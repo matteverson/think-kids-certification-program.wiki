@@ -13,3 +13,7 @@ The front end allows [Formly](https://github.com/formly-js/angular-formly)-compl
 ## Server
 
 The server is a simple REST API alongside the static HTML+JS of the client. It currently runs on Heroku using MongoLab, but could be moved to any host supplying NodeJS and MongoDB.
+
+## Building
+
+Run `npm install` then `grunt build`. To start the local development webserver run `grunt serve`.
